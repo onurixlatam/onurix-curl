@@ -1,0 +1,22 @@
+name: 💡 Solicitar una mejora
+description: Propón una nueva funcionalidad
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: ¿Qué problema resolvería?
+      description: Describe la necesidad o el caso de uso
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Solución propuesta
+      description: Cómo te gustaría que funcionara
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Alternativas consideradas
+      description: Otras soluciones o workarounds que hayas probado

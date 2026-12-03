@@ -1,0 +1,55 @@
+name: 🐞 Reportar un error
+description: Algo no funciona como se espera
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por reportar. **No incluyas tu API key, tokens ni datos de tus clientes.**
+        Antes de abrir el issue, revisa la [documentación](https://docs.onurix.com/).
+  - type: input
+    id: version
+    attributes:
+      label: Versión
+      description: Versión del SDK o del paquete que estás usando
+      placeholder: "1.2.0"
+  - type: input
+    id: entorno
+    attributes:
+      label: Entorno
+      description: Lenguaje, versión y sistema operativo
+      placeholder: "PHP 8.2 en Ubuntu 22.04"
+  - type: dropdown
+    id: servicio
+    attributes:
+      label: Servicio afectado
+      options:
+        - SMS
+        - WhatsApp
+        - Llamadas
+        - Email
+        - Acortador de URL
+        - Validación de teléfonos
+        - Otro
+    validations:
+      required: true
+  - type: textarea
+    id: descripcion
+    attributes:
+      label: ¿Qué pasó?
+      description: Qué esperabas que ocurriera y qué ocurrió en realidad
+    validations:
+      required: true
+  - type: textarea
+    id: codigo
+    attributes:
+      label: Código para reproducirlo
+      description: El fragmento mínimo que reproduce el error
+      render: shell
+  - type: textarea
+    id: logs
+    attributes:
+      label: Respuesta o error de la API
+      description: Mensaje de error, código HTTP o respuesta recibida
+      render: json
