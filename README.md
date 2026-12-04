@@ -1,5 +1,7 @@
 # Ejemplos de Cliente API de Onurix con cURL (Shell Script)
 
+[![CI](https://github.com/onurixlatam/onurix-curl/actions/workflows/ci.yml/badge.svg)](https://github.com/onurixlatam/onurix-curl/actions/workflows/ci.yml)
+
 [![Shell Script](https://img.shields.io/badge/Shell_Script-4.0+-121011?style=flat&logo=gnu-bash&logoColor=white)](https://www.gnu.org/software/bash/)
 [![cURL](https://img.shields.io/badge/cURL-7.0+-000000?style=flat&logo=curl&logoColor=white)](https://curl.se/)
 

@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    name: Shell
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verificar sintaxis de los scripts
+        run: git ls-files '*.sh' | xargs -n1 bash -n
+      - name: ShellCheck (solo errores)
+        run: shellcheck -s bash -S error $(git ls-files '*.sh')
