@@ -1,6 +1,7 @@
 # Ejemplos de Cliente API de Onurix con cURL (Shell Script)
 
 [![CI](https://github.com/onurixlatam/onurix-curl/actions/workflows/ci.yml/badge.svg)](https://github.com/onurixlatam/onurix-curl/actions/workflows/ci.yml)
+[![Importar en Postman](https://img.shields.io/badge/Postman-Importar_colección-FF6C37?style=flat&logo=postman&logoColor=white)](https://github.com/onurixlatam/postman#-installation)
 
 [![Shell Script](https://img.shields.io/badge/Shell_Script-4.0+-121011?style=flat&logo=gnu-bash&logoColor=white)](https://www.gnu.org/software/bash/)
 [![cURL](https://img.shields.io/badge/cURL-7.0+-000000?style=flat&logo=curl&logoColor=white)](https://curl.se/)
@@ -30,6 +31,7 @@ Este repositorio contiene ejemplos de código en Shell Script utilizando `cURL` 
     - [Parámetros Específicos](#parámetros-específicos)
     - [Ejemplo de Petición para `sms/SendSMS.sh`](#ejemplo-de-petición-para-smssendsmssh)
     - [Ejemplo de petición para `whatsapp\SendWhatsApp2FA.sh`](#ejemplo-de-petición-para-whatsappsendwhatsapp2fash)
+  - [🧪 Probar sin código con Postman](#-probar-sin-código-con-postman)
   - [📚 Documentación Completa de la API](#-documentación-completa-de-la-api)
   - [📄 Licencia](#-licencia)
   - [📞 Soporte](#-soporte)
@@ -177,6 +179,20 @@ curl --location 'https://onurix.com/api/v1/whatsapp/send?key=************&client
 --header 'Content-Type: application/json' \
 --data '{ "phones": "30012345678", "header": { "1": { "type": "image", "value": { "link": "https://tudominio.com/archivo-video.mp4" } } }, "body": { "1": { "type": "text", "value": "" }, "2": { "type": "text", "value": "" } }, "button": {} }'
 ```
+
+## 🧪 Probar sin código con Postman
+
+¿Quieres probar la API antes de escribir código? Importa la colección oficial de Postman, que trae todos los endpoints listos:
+
+1. Abre Postman (aplicación de escritorio o [versión web](https://web.postman.co/)).
+2. Haz clic en **Import**.
+3. Pega este enlace y haz clic en **Import**:
+   ```
+   https://raw.githubusercontent.com/onurixlatam/postman/main/Onurix-API.postman_collection.json
+   ```
+4. Guarda tus credenciales en el **Vault** de Postman (botón *Vault*, abajo a la derecha) como `onurix_client_id` y `onurix_key`.
+
+Más detalles en el repositorio [onurixlatam/postman](https://github.com/onurixlatam/postman).
 
 ## 📚 Documentación Completa de la API
 
